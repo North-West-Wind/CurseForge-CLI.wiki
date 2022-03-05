@@ -15,3 +15,11 @@ git clone https://github.com/North-West-Wind/CurseForge-CLI.git
 
 # Installing
 CurseForge CLI requires no installation. It stores data in the directory where it is run.
+
+# Running
+If you obtain the program from the release ZIP, you will find yourself 3 files:
+- curseforge-cli.jar
+- curseforge.bat
+- curseforge
+`curseforge-cli.jar` is the main program.
+`curseforge.bat` and `curseforge` are wrappers of the JAR file. When running on Windows, use the `.bat` file. When running on Linux, use the other one.
