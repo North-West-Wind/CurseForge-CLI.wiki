@@ -16,6 +16,8 @@ git clone https://github.com/North-West-Wind/CurseForge-CLI.git
 # Installing
 CurseForge CLI requires no installation. It stores data in the directory where it is run.
 
+However, if you really want to, you can add the directory to your PATH environment variable. Then, you can run `curseforge` instead of `./curseforge`.
+
 # Running
 If you obtain the program from the release ZIP, you will find yourself 3 files:
 - curseforge-cli.jar
