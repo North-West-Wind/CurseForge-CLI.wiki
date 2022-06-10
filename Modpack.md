@@ -3,13 +3,13 @@ To manage modpacks, we will use the `modpack` command.
 # Installing Modpacks
 In order to install modpacks, the subcommand `install` will be used. The usage is as followed:
 ```bash
-./curseforge modpack install <ID> [FileID]
+./curseforge modpack install <ID[_FileID]>
 ```
 The ID parameter is the ID of the modpack. You can copy the ID from the modpack's CurseForge page.  
 The FileID is an optional parameter of one of the ZIP files of the modpack. It is used to 
-For example, to install [Sky Farm v1.3.5](https://www.curseforge.com/minecraft/modpacks/sky-farm-1-16/files/3636191), run:
+For example, to install [Sky Farm v1.3.5](https://www.curseforge.com/minecraft/modpacks/sky-farm-1-16/files/3636191) and [Sky Factory Latest Version](https://www.curseforge.com/minecraft/modpacks/skyfactory-4/files/3565683), run:
 ```bash
-./curseforge modpack install 476089 3636191
+./curseforge modpack install 476089_3636191 296062
 ```
 By installing a modpack, CurseForge CLI also generates a profile for the Minecraft Launcher if it is able to find it. However, it is not guaranteed the version of mod loader generated exists on the computer.
 
